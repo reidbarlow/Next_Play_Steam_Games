@@ -35,6 +35,9 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 Note: Never type your Gemini key into the notebook.
 
+## Streamlit App Link
+https://app-for-steam-games-96xjk5xbuztcq4ajjbad9t.streamlit.app/
+
 ## Example output
 **Sub-question 1:**
 
