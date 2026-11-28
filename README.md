@@ -1,11 +1,11 @@
 # Next Play Steam Games
 
-A small Python app helps a player pick which game to play and have the best expierence.
+A small Python app helps a player pick which game to play in order to have the best expierence.
 
 > A course project for MIST 4600: Computer Programming in Business at the University of Georgia's Terry College of Business (Fall 2026).
 
 ## Problem
-A player wants to pick a game to play but is overwhelemed with options. They want a game that they will have a good time playing and want to go back to. 
+A player wants to pick a game to play but is overwhelemed with options. They want to pick a game that they will have a good time playing and want to go back to. 
 
 **My app pulls data on active player counts, average playtime, and user reviews, then ranks games so gamers can pick titles with engaged communities and strong audience appeal.**
 
